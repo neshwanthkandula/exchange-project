@@ -1,0 +1,1 @@
+{"root":["./src/redismanager.ts","./src/index.ts","./src/trade/engine.ts","./src/trade/orderbook.ts","./src/trade/event.ts","./src/types/fromapi.ts","./src/types/index.ts","./src/types/toapi.ts","./src/types/tows.ts"],"version":"5.8.2"}
