@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const BASE_URL = "http://localhost:3000";
+const BASE_URL = `http://${process.env.NEXT_PUBLIC_VM_IP}:3000`;
 
 export async function runBot({
   market,

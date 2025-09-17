@@ -27,7 +27,7 @@ const OpenBook: React.FC<OpenbookProps> = ({ market }) => {
 
     const fetchOrders = async () => {
       try {
-        const res = await axios.post("http://localhost:3000/api/v1/order/open", {
+        const res = await axios.post(`http://${process.env.NEXT_PUBLIC_VM_IP}:3000/api/v1/order/open`, {
           //@ts-ignore
           userId: session.user.id,
           market,
@@ -45,7 +45,7 @@ const OpenBook: React.FC<OpenbookProps> = ({ market }) => {
 
   const handleCancel = async (orderId: string) => {
     try {
-      await axios.delete("http://localhost:3000/api/v1/order", {
+      await axios.delete(`http://${process.env.NEXT_PUBLIC_VM_IP}:3000/api/v1/order`, {
         data: { orderId, market },
       });
 

@@ -4,7 +4,6 @@ import { Fill ,Order, Orderbook } from "./Orderbook";
 import { ORDER_UPDATE, TRADE_ADDED } from "../types/index";
 import { RedisManager } from "../RedisManager";
 import fs from "fs";
-import { error } from "console";
 
 export const BASE_CURRENCY = "INR";
 
@@ -70,7 +69,7 @@ export class Engine{
     }
 
     setBaseBalances() {
-        this.balances.set("1", {
+        this.balances.set("101", {
             [BASE_CURRENCY]: {
                 available: 10000000,
                 locked: 0
@@ -81,7 +80,7 @@ export class Engine{
             }
         });
 
-        this.balances.set("2", {
+        this.balances.set("102", {
             [BASE_CURRENCY]: {
                 available: 10000000,
                 locked: 0
@@ -92,7 +91,7 @@ export class Engine{
             }
         });
 
-        this.balances.set("5", {
+        this.balances.set("105", {
             [BASE_CURRENCY]: {
                 available: 10000000,
                 locked: 0

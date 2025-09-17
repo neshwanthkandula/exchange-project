@@ -1,7 +1,7 @@
 import axios from "axios"
 import { Depth , KLine , Ticker ,Trade ,props} from "./types"
 
-const BASE_URL = "http://localhost:3000/api/v1";
+const BASE_URL = `http://${process.env.NEXT_PUBLIC_VM_IP}:3000/api/v1`;
 
 export async function getTicker(market: string): Promise<props> {
     const tickers = await getTickers();

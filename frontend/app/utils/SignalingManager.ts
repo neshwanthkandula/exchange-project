@@ -1,6 +1,6 @@
 import { Ticker , Trade , Depth , KLine } from "../utils/types";
 
-export const BASE_URL = "ws://localhost:3001"
+export const BASE_URL = `ws://${process.env.NEXT_PUBLIC_VM_IP}:3001`
 
 export class SignalingManager{
     private ws : WebSocket;

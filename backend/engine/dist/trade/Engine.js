@@ -50,7 +50,7 @@ class Engine {
         fs_1.default.writeFileSync("./snapshot.json", JSON.stringify(snapshotSnapshot));
     }
     setBaseBalances() {
-        this.balances.set("1", {
+        this.balances.set("101", {
             [exports.BASE_CURRENCY]: {
                 available: 10000000,
                 locked: 0
@@ -60,7 +60,7 @@ class Engine {
                 locked: 0
             }
         });
-        this.balances.set("2", {
+        this.balances.set("102", {
             [exports.BASE_CURRENCY]: {
                 available: 10000000,
                 locked: 0
@@ -70,7 +70,7 @@ class Engine {
                 locked: 0
             }
         });
-        this.balances.set("5", {
+        this.balances.set("105", {
             [exports.BASE_CURRENCY]: {
                 available: 10000000,
                 locked: 0

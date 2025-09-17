@@ -42,7 +42,7 @@ export default function Page() {
       const qty_delete = (Number(qty) * -1).toString();
       const amount_delete = (Number(amount) * -1).toString();
 
-      const { data } = await axios.post("http://localhost:3000/api/v1/onramp", {
+      const { data } = await axios.post(`http://${process.env.NEXT_PUBLIC_VM_IP}:3000/api/v1/onramp`, {
         userId,
         type,
         market,

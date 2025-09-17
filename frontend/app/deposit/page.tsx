@@ -39,7 +39,7 @@ export default function Page() {
       setDone(false);
       setError(null);
 
-      const { data } = await axios.post("http://localhost:3000/api/v1/onramp", {
+      const { data } = await axios.post(`http://${process.env.NEXT_PUBLIC_VM_IP}:3000/api/v1/onramp`, {
         userId,
         type,
         market,

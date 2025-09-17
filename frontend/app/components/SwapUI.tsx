@@ -33,7 +33,7 @@ export function SwapUI({ market }: { market: string }) {
                 market: market
             };
 
-            const response = await axios.post('http://localhost:3000/api/v1/order', orderData);
+            const response = await axios.post(`http://${process.env.NEXT_PUBLIC_VM_IP}:3000/api/v1/order`, orderData);
 
             if (response.status === 200) {
                 setMessage(`Order placed successfully!`);
